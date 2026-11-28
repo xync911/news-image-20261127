@@ -12,7 +12,8 @@ at Ukraine overnight; Congo's Ebola outbreak passes 12,000 cases;
 Thanksgiving storms cut power to 800,000 customers in the US.
 
 Deterministic: the same input always produces the same output bytes,
-verified by running it twice and comparing the hashes.
+verified by running it twice and comparing the hashes. The remote copy
+was verified byte-identical before submission.
 """
 import os
 import shutil
